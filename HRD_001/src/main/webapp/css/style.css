@@ -1,0 +1,61 @@
+@charset "UTF-8";
+* {margin: 0; padding: 0; }
+ul, li {list-style: none; }
+a {text-decoration: none; color: #fff; }
+table, th, td {border: 1px solid #000; }
+body {background: #bbb; }
+
+#header {
+	background: blue;
+	width: 100%;
+	height: 80px;
+	text-align: center;
+	line-height: 80px;
+	color: #fff;
+}
+
+#nav {
+	background: skyblue;
+	width: 100%;
+	height: 40px;
+	line-height: 40px;
+}
+#nav ul li {
+	float: left;
+	margin: 0 10px;
+}
+
+#section {
+	width: 100%;
+}
+#section h2 {
+	text-align: center;
+	margin: 30px 0 20px 0;
+}
+#section p {
+	margin-left: 10px;
+}
+#section table {
+	margin: 0 auto;
+}
+#section table th, #section table td {
+	text-align: center;
+	padding: 5px;
+}
+#section .joinTable tr:not(:last-child) td {
+	text-align: left;
+	padding-left: 5px;
+}
+
+#footer {
+	position: fixed;
+	left: 0;
+	bottom: 0;
+	width: 100%;
+	height: 30px;
+	background: blue;
+	text-align: center;
+	line-height: 30px;
+	font-size: 11px;
+	color: #fff;
+}
